@@ -1,10 +1,45 @@
-# Taiwan Rust Service Template
+# Taiwan Government Application Portal — Deutsch
 
-## Überblick (Teilübersetzung)
+[繁體中文](README.md) | [English](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
-Dies ist eine Zusammenfassung. Volltext: README.md (Traditionelles Chinesisch/Englisch); Unübersetztes ist als solches gekennzeichnet.
+> Erweiterte Zusammenfassung. Die README auf traditionellem Chinesisch / Englisch ist die vollständige Referenz.
 
-- Local / 本機: `http://127.0.0.1:8938` · MIT · HHHuang
-- AI: `GET /api/ai/status`, `POST /api/ai/start|stop` (>=85C downshift, >=90C defer; unreadable = cannot_judge)
-- Evidence/PMTiles: `GET /api/evidence` (cannot_judge if not integrated)
-- Offline: local service starts offline; CDN/tiles/upstream need connectivity.
+![Screenshot](docs/screenshot.png)
+
+## Überblick
+
+Suche nach Behördenanträgen, ähnliche Dienste, offizielle Links und Checklisten.
+
+Creator: HHHuang · License: MIT · Rust
+
+## Hauptfunktionen
+
+- 16 application categories with keyword and similarity search
+- Official .gov.tw links only; no personal-data collection
+- Local-only progress tracking and checklist JSON download
+
+## Statische gehostete Demo
+
+[Statische gehostete Demo](https://thorughbred78ai-svg.github.io/flagship-demo.html#taiwan-gov-application-portal) — Synthetische Beispielausgabe und Screenshot ansehen. Kein Backend und keine Live-Daten sind verbunden.
+
+## Lokal ausführen
+
+```sh
+git clone https://github.com/thorughbred78ai-svg/taiwan-gov-application-portal
+cd taiwan-gov-application-portal
+cargo run --release
+# http://127.0.0.1:8938
+```
+
+## Sicherheit und Grenzen
+
+- Bindet standardmäßig an 127.0.0.1. Vor externer Bereitstellung Authentifizierung, TLS und Rechteprüfung erforderlich.
+- Keine vertraulichen oder personenbezogenen Daten eingeben.
+- cannot_judge bedeutet nicht sicher. Professionelle / menschliche Endentscheidung ist erforderlich.
+
+## Links
+
+- [Demo guide](docs/DEMO.md)
+- [API](docs/API.md)
+- [Security](SECURITY.md)
+- [Showcase](https://thorughbred78ai-svg.github.io/)

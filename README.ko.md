@@ -1,10 +1,45 @@
-# Taiwan Rust Service Template
+# Taiwan Government Application Portal — 한국어
 
-## 개요 (부분 번역)
+[繁體中文](README.md) | [English](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
-이 문서는 요약 스텁입니다. 전문은 README.md(번체 중국어/영어)가 정본이며, 미번역 부분은 그대로 명시합니다.
+> 확장 요약입니다. 전체 사양은 번체 중국어/영어 README가 기준입니다.
 
-- Local / 本機: `http://127.0.0.1:8938` · MIT · HHHuang
-- AI: `GET /api/ai/status`, `POST /api/ai/start|stop` (>=85C downshift, >=90C defer; unreadable = cannot_judge)
-- Evidence/PMTiles: `GET /api/evidence` (cannot_judge if not integrated)
-- Offline: local service starts offline; CDN/tiles/upstream need connectivity.
+![Screenshot](docs/screenshot.png)
+
+## 개요
+
+정부 신청 키워드 검색, 유사 서비스, 공식 링크, 체크리스트.
+
+Creator: HHHuang · License: MIT · Rust
+
+## 주요 기능
+
+- 16 application categories with keyword and similarity search
+- Official .gov.tw links only; no personal-data collection
+- Local-only progress tracking and checklist JSON download
+
+## 정적 호스팅 데모
+
+[정적 호스팅 데모](https://thorughbred78ai-svg.github.io/flagship-demo.html#taiwan-gov-application-portal) — 합성 샘플 출력과 스크린샷을 볼 수 있습니다. 백엔드나 실시간 데이터는 연결되어 있지 않습니다.
+
+## 로컬 실행
+
+```sh
+git clone https://github.com/thorughbred78ai-svg/taiwan-gov-application-portal
+cd taiwan-gov-application-portal
+cargo run --release
+# http://127.0.0.1:8938
+```
+
+## 보안과 제한
+
+- 기본적으로 127.0.0.1에 바인딩합니다. 외부 공개 전 인증, TLS, 권한 검토가 필요합니다.
+- 기밀 정보나 개인정보를 입력하지 마세요.
+- cannot_judge는 안전하다는 뜻이 아닙니다. 전문가/사람의 최종 판단이 필요합니다.
+
+## 링크
+
+- [Demo guide](docs/DEMO.md)
+- [API](docs/API.md)
+- [Security](SECURITY.md)
+- [Showcase](https://thorughbred78ai-svg.github.io/)
