@@ -1,5 +1,7 @@
 # Taiwan Government Application Portal / 政府申請整合平台
 
+Part of the Taiwan disaster-resilience & civic-tech open-data suite (public service access). See [Taiwan Disaster Resilience & Civic Tech Open Data](https://thorughbred78ai-svg.github.io/resilience.html). `cannot_judge` never means safe.
+
 ## Docker (one command)
 
 ```bash
