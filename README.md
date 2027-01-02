@@ -50,7 +50,7 @@ flowchart LR
 </details>
 
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-axum-orange.svg)](https://www.rust-lang.org/)
 [![Creator](https://img.shields.io/badge/Creator-HHHuang-blue.svg)](https://github.com/thorughbred78ai-svg)
 
@@ -82,4 +82,4 @@ cargo run --release   # http://127.0.0.1:8938
 
 See `docs/GOV-APPLICATION-PORTAL.md`, `docs/DEMO.md`, `docs/API.md`, `SKILL.md`, `mcp/README.md`, `telegram/README.md` (example only, not connected).
 
-Creator: HHHuang · License: MIT. Unofficial open-source tool; not a government service.
+Creator: HHHuang · License: MIT OR Apache-2.0. Unofficial open-source tool; not a government service.
