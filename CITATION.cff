@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Taiwan Government Application Portal"
+authors:
+  - name: "HHHuang"
+license: MIT
+repository-code: "https://github.com/thorughbred78ai-svg/taiwan-gov-application-portal"
+abstract: "Search Taiwan government applications across 16 categories by keyword and similar services, with preparation checklists and links only to official .gov.tw sites; no personal-data collection and no submission on your behalf."
+keywords:
+  - "taiwan"
+  - "government"
+  - "public-services"
+  - "rust"
+  - "open-data"

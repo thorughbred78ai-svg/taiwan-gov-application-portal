@@ -8,6 +8,14 @@
 
 ![Screenshot](docs/screenshot.png)
 
+## Use cases / When to use
+
+- Find which Taiwan agency handles an application and what documents to prepare.
+- Discover similar government services you may also qualify for.
+- Track preparation progress locally in your browser.
+
+Not for: Not an official government website; it never collects personal data or submits applications, and final requirements are on the official .gov.tw pages.
+
 ## Architecture
 
 ![Government Application Portal architecture: citizen keyword search across 16 categories in a Rust portal returns agency, verification, documents and steps with checklist JSON and localStorage progress, linking only to official .gov.tw sites with no personal-data collection or submission endpoint.](docs/architecture.png)
