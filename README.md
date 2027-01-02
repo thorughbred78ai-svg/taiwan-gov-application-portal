@@ -1,5 +1,19 @@
 # Taiwan Government Application Portal / 政府申請整合平台
 
+## Docker (one command)
+
+```bash
+docker run --rm -p 127.0.0.1:8938:8938 ghcr.io/thorughbred78ai-svg/taiwan-gov-application-portal:latest
+# then open http://127.0.0.1:8938/
+```
+
+Or build locally: `docker compose up --build`. The container binds
+`0.0.0.0:8938` internally; the example publishes on loopback only.
+This service has no login by default — do not expose it to the public
+internet without a reverse proxy / access control. Docker 一鍵啟動如上；
+預設僅綁本機，對外暴露前請加存取控制。
+
+
 [繁體中文](#繁體中文) | [English](#english) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 > **Pain point:** Taiwan government applications are scattered across agencies. This flagship searches 16 application categories by keyword, recommends similar services, gives preparation checklists and links only to official `.gov.tw` sites — without collecting personal data or submitting anything for you.
