@@ -8,6 +8,24 @@
 
 ![Screenshot](docs/screenshot.png)
 
+## Architecture
+
+![Government Application Portal architecture: citizen keyword search across 16 categories in a Rust portal returns agency, verification, documents and steps with checklist JSON and localStorage progress, linking only to official .gov.tw sites with no personal-data collection or submission endpoint.](docs/architecture.png)
+
+<details>
+<summary>Architecture diagram source (Mermaid)</summary>
+
+```mermaid
+flowchart LR
+  USER[Citizen search: 16 categories] --> PORTAL[Rust axum portal]
+  PORTAL --> CHECK[Checklist JSON + localStorage progress]
+  PORTAL --> GOV[Official .gov.tw links only]
+  PORTAL -.-> NONE[No personal data / no submission]
+```
+
+</details>
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-axum-orange.svg)](https://www.rust-lang.org/)
 [![Creator](https://img.shields.io/badge/Creator-HHHuang-blue.svg)](https://github.com/thorughbred78ai-svg)
